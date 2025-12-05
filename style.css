@@ -1,0 +1,77 @@
+
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom right, #222, #000);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Game card */
+.container {
+  background: #0e0e0e;
+  padding: 30px;
+  text-align: center;
+  width: 350px;
+  border-radius: 10px;
+
+  /* neon border */
+  border: 3px solid #00eaff;
+  box-shadow: 0 0 15px #00eaff;
+}
+
+/* Heading */
+.container h1 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* Sub heading */
+.container p {
+  color: #ccc;
+  margin-top: 0;
+}
+
+/* Input field */
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 8px;
+  border: 2px solid #00eaff;
+  outline: none;
+  font-size: 15px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Check button */
+#checkBtn {
+  background-color: white;
+}
+
+/* Restart button */
+#restartBtn {
+  background-color: white;
+}
+
+/* Message */
+#message {
+  margin-top: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
